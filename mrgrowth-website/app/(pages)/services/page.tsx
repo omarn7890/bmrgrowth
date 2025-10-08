@@ -1,9 +1,18 @@
+import ServicesIntroSection from '@/app/components/sections/ServicesIntroSection';
+import ServicesDetailsSection from '@/app/components/sections/ServicesDetailsSection';
+import ServicesIntegrationSection from '@/app/components/sections/ServicesIntegrationSection';
+import ServicesInvestmentSection from '@/app/components/sections/ServicesInvestmentSection';
+import ServicesCtaSection from '@/app/components/sections/ServicesCtaSection';
+
 const ServicesPage = () => {
   return (
-    <div className="container mx-auto px-4 py-16">
-      <h1 className="text-4xl font-bold text-dark-navy">Our Services</h1>
-      <p className="mt-4 text-lg text-gray">Content for the services page will be added here.</p>
-    </div>
+    <>
+      <ServicesIntroSection />
+      <ServicesDetailsSection />
+      <ServicesIntegrationSection />
+      <ServicesInvestmentSection />
+      <ServicesCtaSection />
+    </>
   );
 };
 

@@ -1,9 +1,22 @@
+import AboutIntroSection from '@/app/components/sections/AboutIntroSection';
+import AboutMissionVisionSection from '@/app/components/sections/AboutMissionVisionSection';
+import AboutDifferentiatorsSection from '@/app/components/sections/AboutDifferentiatorsSection';
+import AboutApproachValuesSection from '@/app/components/sections/AboutApproachValuesSection';
+import AboutClientsIndustriesSection from '@/app/components/sections/AboutClientsIndustriesSection';
+import AboutCommitmentSection from '@/app/components/sections/AboutCommitmentSection';
+import AboutCtaSection from '@/app/components/sections/AboutCtaSection';
+
 const AboutPage = () => {
   return (
-    <div className="container mx-auto px-4 py-16">
-      <h1 className="text-4xl font-bold text-dark-navy">About Us</h1>
-      <p className="mt-4 text-lg text-gray">Content for the about page will be added here.</p>
-    </div>
+    <>
+      <AboutIntroSection />
+      <AboutMissionVisionSection />
+      <AboutDifferentiatorsSection />
+      <AboutApproachValuesSection />
+      <AboutClientsIndustriesSection />
+      <AboutCommitmentSection />
+      <AboutCtaSection />
+    </>
   );
 };
 

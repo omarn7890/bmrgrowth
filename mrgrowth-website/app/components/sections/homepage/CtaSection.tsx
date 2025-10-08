@@ -18,6 +18,9 @@ const CtaSection = () => {
             {ctaSection.cta_button.text}
           </Button>
         </div>
+        <p className="mx-auto mt-4 max-w-2xl text-sm text-light-blue/80">
+            {ctaSection.subtext}
+        </p>
       </div>
     </section>
   );

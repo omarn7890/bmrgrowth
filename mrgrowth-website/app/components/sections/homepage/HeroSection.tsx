@@ -13,6 +13,9 @@ const HeroSection = () => {
         <p className="mx-auto mt-6 max-w-2xl text-lg text-gray md:text-xl">
           {heroSection.subheadline}
         </p>
+        <p className="mx-auto mt-4 max-w-3xl text-base text-gray">
+          {heroSection.description}
+        </p>
         <div className="mt-10 flex justify-center gap-4">
           <Button href={heroSection.cta_buttons[0].link} size="lg">
             {heroSection.cta_buttons[0].text}
